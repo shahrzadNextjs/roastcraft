@@ -14,10 +14,10 @@ export default function RoastingPreview() {
           </h2>
 
           <p className="mb-8 leading-8 text-gray-400">
-            We carefully roast every batch to bring out the unique
-            character, aroma, and flavor of each coffee bean.
-            Our approach combines precision, patience, and passion
-            to create an exceptional cup every time.
+            We carefully roast every batch to bring out the unique character,
+            aroma, and flavor of each coffee bean. Our approach combines
+            precision, patience, and passion to create an exceptional cup every
+            time.
           </p>
 
           <a
